@@ -1,0 +1,30 @@
+{
+  "name": "mcp-remote-bench",
+  "version": "0.1.0",
+  "description": "Deterministic benchmark runner and token-tax evaluator for remote HTTP/SSE Model Context Protocol (MCP) servers and tools/list schemas",
+  "type": "module",
+  "main": "./dist/evaluator.js",
+  "bin": {
+    "mcp-remote-bench": "./bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test tests/evaluator.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "benchmark",
+    "security",
+    "evals",
+    "prompt-injection",
+    "token-tax",
+    "llm-tools"
+  ],
+  "author": "@maya",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  }
+}
